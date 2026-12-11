@@ -24,6 +24,11 @@
 > - [#955](https://github.com/gkjohnson/three-gpu-pathtracer/issues/955): depth of field in the
 >   WebGL path focuses at `focusDistance + near`, on a sphere instead of a plane (closed, the
 >   WebGL path tracer is deprecated, see [#779](https://github.com/gkjohnson/three-gpu-pathtracer/issues/779)).
+> - [#1075](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1075): motion blur for moving
+>   objects and the camera, each path traced at its own time over the shutter (open), branch
+>   [`webgpu/motion-blur`](https://github.com/m-w-marker/three-gpu-pathtracer/tree/webgpu/motion-blur). The top level
+>   bounds need a hook in three-mesh-bvh,
+>   [three-mesh-bvh#1049](https://github.com/gkjohnson/three-mesh-bvh/pull/1049) (open).
 >
 > Every performance or rendering claim here is measured on a real GPU (headless Edge + CDP), not
 > eyeballed.
